@@ -1,0 +1,16 @@
+:root {
+    /* soft olive-grey background like your friend's vibe; tweak to taste */
+    --app-bg: #e0e3da;
+  }
+  
+  body {
+    background: var(--app-bg);
+  }
+  
+  /* prettier cards */
+  .app-card.ui.segment {
+    background: #fff;
+    border-radius: 16px !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08) !important;
+  }
+  
